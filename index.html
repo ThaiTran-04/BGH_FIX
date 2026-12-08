@@ -1,0 +1,1943 @@
+<!-- WordPress content fragment: reuse the site's header/footer. Upload the project's images folder to the website root as /images/ before publishing. -->
+<div class="bgh-page" id="bgh-page">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,700&family=Roboto:wght@300;400;500;700&display=swap");
+
+        .bgh-page{
+            overflow-x: hidden;
+        }
+
+        @font-face {
+            font-family: 'Atlante Display';
+            src: local('Atlante Display'), local('AtlanteDisplay'), local('AtlanteDisplay-Bold'), local('AtlanteDisplay-Medium'), local('AtlanteDisplay-Regular');
+            font-display: swap;
+        }
+
+        .bgh-page{
+            --color-primary-red: #E41F28;
+            --color-text-black: #333333;
+            --color-gold: #FFF8BB;
+            --font-display: 'Atlante Display', 'Montserrat', sans-serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        .bgh-page *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .bgh-page{
+            background-color: #faf7f2;
+            background-image: url('./images/bg_tile.png');
+            background-repeat: repeat;
+            color: #333333;
+            line-height: 1.6;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            overflow-x: hidden;
+            padding-bottom: 96px;
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+        }
+
+        /* ========================================= */
+        /* 1. TOPBAR                                 */
+        /* ========================================= */
+        .bgh-page .vl-topbar{
+            background-color: #E41F28;
+            width: 100%;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .bgh-page .vl-topbar-inner{
+            max-width: 1220px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .bgh-page .topbar-btn-apply{
+            background-color: #ff9800;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 4px;
+            transition: background 0.2s;
+            display: inline-block;
+        }
+        .bgh-page .topbar-btn-apply:hover{
+            background-color: #e68a00;
+        }
+
+        .bgh-page .topbar-link{
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 12.5px;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .bgh-page .topbar-link:hover{
+            opacity: 0.85;
+        }
+
+        .bgh-page .topbar-sep{
+            color: rgba(255,255,255,0.6);
+            font-size: 12px;
+        }
+
+        .bgh-page .topbar-lang-pills{
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .bgh-page .lang-pill{
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #9b111e;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 12px;
+            cursor: pointer;
+            border: 1px solid rgba(255,255,255,0.25);
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+        .bgh-page .lang-pill img{
+            width: 14px;
+            height: auto;
+            border-radius: 2px;
+        }
+        .bgh-page .lang-pill.active{
+            background: #7d0d18;
+        }
+
+        /* ========================================= */
+        /* 2. MENU ĐIỀU HƯỚNG VÀ LOGO                */
+        /* ========================================= */
+        .bgh-page .vl-nav-wrapper{
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            position: relative;
+            z-index: 9999;
+        }
+
+        .bgh-page .vl-nav-container{
+            font-family: 'Montserrat', sans-serif;
+            max-width: 1220px;
+            width: 100%;
+            height: 65px; 
+            background: #ffffff;
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+            position: relative; 
+            padding: 0 20px; 
+            box-sizing: border-box; 
+            margin: 0 auto;
+        }
+
+        .bgh-page .vl-logo-link{
+            display: flex;
+            align-items: center;
+            height: 100%;
+            text-decoration: none;
+            padding-right: 20px;
+        }
+        
+        .bgh-page .vl-logo-img{
+            height: 45px; 
+            width: auto;
+            object-fit: contain;
+        }
+
+        .bgh-page .vl-menu{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            gap: 22px; 
+            height: 100%;
+        }
+
+        .bgh-page .vl-menu-item{
+            position: static; 
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+        
+        .bgh-page .vl-menu-item.dropdown-basic{
+            position: relative;
+        }
+
+        .bgh-page .vl-menu-link{
+            text-decoration: none;
+            color: #333333;
+            font-size: 14px; 
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.3s;
+            cursor: pointer;
+            white-space: nowrap; 
+            height: 100%; 
+        }
+
+        .bgh-page .vl-menu-link svg{
+            width: 10px;
+            height: 10px;
+            stroke: #666;
+            transition: transform 0.3s, stroke 0.3s;
+        }
+
+        .bgh-page .vl-menu-item:hover .vl-menu-link{
+            color: #E41F28;
+        }
+        .bgh-page .vl-menu-item:hover .vl-menu-link svg{
+            stroke: #E41F28;
+            transform: rotate(180deg);
+        }
+
+        /* Khung Dropdown Nhỏ */
+        .bgh-page .vl-dropdown{
+            position: absolute;
+            top: 100%; 
+            left: 0;
+            background: #ffffff;
+            border-radius: 12px;
+            border-top: 3px solid #E41F28;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            min-width: 260px;
+            padding: 10px 0;
+        }
+        
+        .bgh-page .vl-dropdown-right{
+            left: auto;
+            right: 0;
+        }
+
+        .bgh-page .vl-menu-item:hover .vl-dropdown{
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .bgh-page .vl-drop-list{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .bgh-page .vl-drop-item{
+            position: relative;
+        }
+
+        .bgh-page .vl-drop-link{
+            text-decoration: none;
+            color: #1a1a1a;
+            font-size: 14px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #f5f5f5;
+            transition: all 0.2s;
+        }
+
+        .bgh-page .vl-drop-item:last-child .vl-drop-link{
+            border-bottom: none;
+        }
+
+        .bgh-page .vl-drop-link::before{
+            content: "›";
+            font-size: 18px;
+            color: #999;
+            margin-right: 10px;
+            line-height: 1;
+            margin-top: -2px;
+            transition: color 0.2s, transform 0.2s;
+            flex-shrink: 0; 
+        }
+
+        .bgh-page .vl-drop-text{
+            flex: 1;
+            line-height: 1.5;
+            white-space: normal;
+        }
+
+        .bgh-page .vl-drop-link.indented{
+            padding-left: 45px;
+        }
+        .bgh-page .vl-drop-link.indented::before{
+            content: "›";
+            font-size: 14px;
+            margin-right: 8px;
+        }
+
+        .bgh-page .vl-drop-link:hover{
+            color: #E41F28;
+            background-color: #fcfcfc;
+        }
+        .bgh-page .vl-drop-link:hover::before{
+            color: #E41F28;
+            transform: translateX(3px);
+        }
+
+        .bgh-page .vl-badge-new{
+            background-color: #E41F28;
+            color: #fff;
+            font-size: 9px;
+            font-weight: 700;
+            padding: 2px 5px;
+            border-radius: 3px;
+            margin-left: 8px;
+            line-height: 1;
+            display: inline-block;
+        }
+
+        /* Mega Menus */
+        .bgh-page .vl-mega-menu{
+            position: absolute;
+            top: 100%;
+            left: 0; 
+            width: 100%; 
+            background: #ffffff;
+            border-radius: 12px;
+            border-top: 3px solid #E41F28;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            padding: 20px;
+            box-sizing: border-box;
+            overflow: hidden; 
+        }
+        
+        .bgh-page .vl-menu-item:hover .vl-mega-menu{
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .bgh-page .vl-mega-news{ display: flex; gap: 20px; }
+        .bgh-page .vl-news-card{ flex: 1; text-align: center; text-decoration: none; }
+        .bgh-page .vl-news-img{ width: 100%; height: 110px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; transition: transform 0.3s; }
+        .bgh-page .vl-news-card:hover .vl-news-img{ transform: scale(1.03); }
+        .bgh-page .vl-news-title{ color: #333333; font-size: 14px; font-weight: 500; transition: color 0.2s; line-height: 1.4;}
+        .bgh-page .vl-news-card:hover .vl-news-title{ color: #E41F28; }
+
+        .bgh-page .vl-mega-courses{ display: flex; gap: 20px; padding: 25px 20px;}
+        .bgh-page .vl-course-col{ flex: 1; }
+        .bgh-page .vl-course-title{ display: flex; align-items: center; color: #E41F28; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid #ffebeb; margin-top: 15px; line-height: 1.3;}
+        .bgh-page .vl-course-title:first-child{ margin-top: 0; }
+        .bgh-page .vl-course-icon{ width: 18px; height: 18px; margin-right: 8px; object-fit: contain; flex-shrink: 0;}
+        .bgh-page .vl-course-list{ list-style: none; padding: 0; margin: 0; }
+        .bgh-page .vl-course-item a{ text-decoration: none; color: #333333; font-size: 13px; display: flex; align-items: center; padding: 7px 0; transition: color 0.2s; }
+        .bgh-page .vl-course-item a::before{ content: "›"; color: #999; margin-right: 6px; font-size: 16px; transition: transform 0.2s; }
+        .bgh-page .vl-course-item a:hover{ color: #E41F28; }
+        .bgh-page .vl-course-item a:hover::before{ color: #E41F28; transform: translateX(3px); }
+
+        .bgh-page .vl-mega-student{ display: flex; gap: 20px; padding: 20px; }
+        .bgh-page .vl-student-cols{ flex: 1.4; display: flex; gap: 20px; z-index: 2; position: relative; } 
+        .bgh-page .vl-student-col{ flex: 1; }
+        .bgh-page .vl-student-img-wrap{ 
+            flex: 1; 
+            display: flex; 
+            align-items: flex-end; 
+            justify-content: flex-end; 
+            margin-bottom: -20px;
+            margin-right: -20px;
+            z-index: 1;
+        }
+        .bgh-page .vl-student-img{ 
+            width: auto; 
+            max-width: 110%; 
+            height: 300px; 
+            object-fit: contain; 
+            object-position: bottom right;
+        }
+
+        /* ========================================= */
+        /* 3. HERO BANNER - THUẦN CODE & CSS         */
+        /* ========================================= */
+        .bgh-page .hero-banner-section{
+            width: 100%;
+            background: #000000;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bgh-page .hero-banner-container{
+            width: 100%;
+            height: auto;
+            aspect-ratio: 2 / 1;
+            background: url('./images/hero_stage.png') center calc(38% - 26px) / cover no-repeat;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .bgh-page .hero-slogan-wrap{
+            text-align: center;
+            padding-top: 30px;
+            padding-left: 20px;
+            padding-right: 20px;
+            z-index: 2;
+        }
+
+        .bgh-page .hero-slogan-l1{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 800;
+            color: #ff3344;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000, 0 1px 2px #fff;
+            margin-bottom: 6px;
+        }
+
+        .bgh-page .hero-slogan-l2{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            font-size: 28px;
+            font-weight: 900;
+            color: #FFF4B5;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 0 0 12px #FFED93, 0 0 25px #DFB863, 0 2px 4px rgba(0,0,0,0.8);
+            margin-bottom: 6px;
+        }
+
+        .bgh-page .hero-slogan-l3{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            color: #FFF4B5;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-shadow: 0 0 10px #FFED93, 0 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .bgh-page .hero-ribbon-bar{
+            width: 100%;
+            background: linear-gradient(180deg, rgba(228,31,40,0) 0%, rgba(228,31,40,0.6) 30%, rgba(228,31,40,0.96) 75%, #E41F28 100%);
+            padding: 32px 20px 26px 20px;
+            z-index: 2;
+        }
+
+        .bgh-page .hero-ribbon-inner{
+            max-width: 1220px;
+            width: 100%;
+            margin: 0 auto;
+            padding-left: 95px;
+            box-sizing: border-box;
+            text-align: left;
+        }
+
+        .bgh-page .hero-ribbon-title{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            color: #ffffff;
+            font-size: 52px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin: 0 0 10px 0;
+            line-height: 1.05;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.35);
+        }
+
+        .bgh-page .hero-ribbon-sub{
+            color: #ffffff;
+            font-size: 30px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.35);
+        }
+
+        /* ========================================= */
+        /* 4. BAN GIÁM HIỆU - THUẦN CODE HTML/CSS    */
+        /* ========================================= */
+        .bgh-page .leadership-wrapper{
+            max-width: 1220px;
+            width: 100%;
+            margin: 50px auto;
+            padding: 0 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .bgh-page .leader-card-row{
+            display: flex;
+            align-items: center;
+            max-width: 1140px;
+            width: 100%;
+            position: relative;
+        }
+
+        .bgh-page .leader-card-row.card-hung{
+            width: calc(100% - 11px);
+            margin-right: auto;
+            margin-left: 10px;
+            margin-bottom: -25px;
+        }
+
+        .bgh-page .leader-card-row.card-nhan{
+            width: 97%;
+            margin-left: auto;
+            margin-top: 90px;
+        }
+
+        .bgh-page .leader-composite-img{
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 1140px;
+            object-fit: contain;
+        }
+
+        /* Khung huy hiệu chân dung hình cuốn sách mở (SVG + Cutout PNG) */
+        .bgh-page .leader-badge-container{
+            position: relative;
+            width: 220px;
+            height: 275px;
+            flex-shrink: 0;
+            z-index: 2;
+        }
+
+        .bgh-page .badge-svg-bg{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            filter: drop-shadow(0 6px 14px rgba(0,0,0,0.18));
+        }
+
+        .bgh-page .leader-cutout-img{
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 230px;
+            height: 320px;
+            max-width: none;
+            max-height: none;
+            object-fit: contain;
+            z-index: 2;
+            pointer-events: none;
+            clip-path: polygon(0 0, 100% 0, 100% 94%, 50% 100%, 0 94%);
+        }
+
+        .bgh-page .leader-composite-portrait{
+            position: absolute;
+            bottom: -42px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% + 100px);
+            height: auto;
+            max-width: none;
+            max-height: none;
+            object-fit: contain;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .bgh-page .card-hung .leader-composite-portrait{
+            bottom: -14px;
+            left: calc(50% - 14px);
+        }
+
+        .bgh-page .card-nhan .leader-composite-portrait{
+            bottom: -17px;
+            left: calc(50% + 36px);
+        }
+
+        .bgh-page .cutout-hung{
+            bottom: 14px;
+            width: 218px;
+            height: 304px;
+        }
+
+        .bgh-page .cutout-nhan{
+            bottom: 14px;
+            width: 205px;
+            height: 292px;
+        }
+
+        /* Khung nội dung text màu đỏ */
+        .bgh-page .leader-info-box{
+            flex: 1;
+            background-color: #E41F28;
+            color: #ffffff;
+            min-height: 160px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 16px 36px 20px;
+            border: 2px solid #e8b95b;
+            transform: translateY(3px);
+            z-index: 1;
+        }
+
+        .bgh-page .card-hung .leader-info-box{
+            margin-left: -68px;
+            margin-right: -20px;
+            padding-left: 84px;
+        }
+
+        .bgh-page .card-nhan .leader-info-box{
+            margin-left: -20px;
+            margin-right: -78px;
+            min-height: 150px;
+            text-align: right;
+            padding-right: 85px;
+            transform: translateY(3px);
+        }
+
+        .bgh-page .leader-info-name{
+            font-size: 22px;
+            font-weight: 800;
+            text-transform: none;
+            letter-spacing: 0.5px;
+            margin: 0;
+            color: #ffffff;
+        }
+
+        .bgh-page .leader-info-role{
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 18px;
+            color: #ffffff;
+            opacity: 0.95;
+        }
+
+        .bgh-page .leader-info-quote{
+            font-size: 17px;
+            font-style: italic;
+            font-weight: 400;
+            line-height: 1.2;
+            margin: 0;
+            text-align: justify;
+            text-align-last: left;
+            color: #ffffff;
+        }
+
+        /* ========================================= */
+        /* 5. SECTION TRIẾT LÝ GIÁO DỤC              */
+        /* ========================================= */
+        .bgh-page .trietly-header-banner{
+            width: 100%;
+            height: 210px;
+            background: linear-gradient(90deg, #E41F28 0%, #E41F28 32%, rgba(228,31,40,0.85) 48%, rgba(228,31,40,0) 68%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bgh-page .trietly-header-banner::before{
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 70%;
+            height: 100%;
+            background: url('./images/LTN-2024-40.jpg') right center / cover no-repeat;
+            z-index: 0;
+        }
+
+        .bgh-page .trietly-header-banner::after{
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, #E41F28 0%, #E41F28 32%, rgba(228,31,40,0.85) 48%, rgba(228,31,40,0) 68%);
+            z-index: 1;
+        }
+
+        .bgh-page .trietly-banner-inner{
+            max-width: 1220px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+            container-type: inline-size;
+        }
+
+        .bgh-page .trietly-banner-title{
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(22px, 8cqi, 48px);
+            font-weight: 800;
+            color: #FFF8BB;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0;
+            line-height: 1.35;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+        }
+
+        .bgh-page .trietly-body-content{
+            max-width: 1220px;
+            width: 100%;
+            margin: 30px auto 45px auto;
+            padding: 0 20px;
+        }
+
+        .bgh-page .office-group-img{
+            position: relative;
+            left: auto;
+            width: 100%;
+            max-width: none;
+            aspect-ratio: 1.8 / 1;
+            margin: 0 auto 40px;
+            display: block;
+            transform: none;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 0;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+        }
+
+        .bgh-page .trietly-main-heading{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            text-align: center;
+            font-size: 34px;
+            font-weight: 800;
+            color: #E41F28;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.15;
+            margin: 0 0 14px;
+        }
+
+        .bgh-page .trietly-main-desc{
+            text-align: center;
+            text-align-last: center;
+            font-size: 18px;
+            font-weight: 400;
+            color: #222222;
+            max-width: 1140px;
+            margin: 0 auto 28px auto;
+            line-height: 1.55;
+            word-spacing: normal;
+        }
+
+        .bgh-page .trietly-main-desc em{
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .bgh-page .pillars-grid{
+            display: flex;
+            gap: 40px;
+            max-width: 1220px;
+            margin: 0 auto;
+        }
+
+        .bgh-page .pillar-card{
+            flex: 1;
+            background-color: #E41F28;
+            border-radius: 0;
+            padding: 28px 22px 58px;
+            color: #ffffff;
+            box-shadow: 0 6px 18px rgba(228, 31, 40, 0.22);
+            transition: transform 0.3s ease;
+            clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+        }
+        .bgh-page .pillar-card:hover{
+            transform: translateY(-4px);
+        }
+
+        .bgh-page .pillar-card h3{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            color: var(--color-gold);
+            font-size: 30px;
+            font-weight: 800;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 24px;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
+
+        .bgh-page .pillar-card ul{
+            list-style: disc;
+            padding-left: 20px;
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.5;
+            text-align: left;
+            text-align-last: left;
+            text-wrap: pretty;
+            overflow-wrap: normal;
+            word-break: normal;
+        }
+
+        .bgh-page .pillar-card li{
+            margin-bottom: 6px;
+            hyphens: none;
+        }
+        .bgh-page .pillar-card li:last-child{
+            margin-bottom: 0;
+        }
+
+        /* ========================================= */
+        /* 6. SỨ MỆNH - TẦM NHÌN - MỤC TIÊU          */
+        /* ========================================= */
+        .bgh-page .section-bar-red{
+            width: 100%;
+            background-color: #E41F28;
+            padding: 26px 20px;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .bgh-page .section-bar-red h2{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            color: var(--color-gold);
+            font-size: 42px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        .bgh-page .bar-mvg h2{
+            color: #FFF8BB;
+        }
+
+        .bgh-page .trietly-banner-title{
+            text-shadow: none;
+        }
+
+        .bgh-page .mvg-container{
+            max-width: 1220px;
+            width: 100%;
+            margin: 48px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .bgh-page .mvg-container + .section-bar-red{
+            margin-top: 48px;
+        }
+
+        .bgh-page .mvg-row{
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+        }
+
+        .bgh-page .mvg-left{
+            flex: 1.75;
+            max-width: 680px;
+        }
+
+        .bgh-page .mvg-heading{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            color: #E41F28;
+            font-size: 34px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin: 0 0 4px;
+            letter-spacing: 0.8px;
+        }
+
+        .bgh-page .mvg-text{
+            font-size: 18px;
+            font-weight: 400;
+            color: #333333;
+            line-height: 1.45;
+            text-align: justify;
+            text-align-last: left;
+            margin: 0;
+        }
+
+        .bgh-page .mvg-text strong{
+            color: #333333;
+            font-weight: 700;
+        }
+
+        .bgh-page .mvg-list{
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 1.55;
+            color: #333333;
+        }
+
+        .bgh-page .mvg-list li{
+            margin: 0 0 1px;
+            display: flex;
+            align-items: baseline;
+            gap: 5px;
+            text-align: justify;
+        }
+
+        .bgh-page .mvg-list strong{
+            color: #333333;
+            font-weight: 800;
+            font-size: 1em;
+            line-height: inherit;
+        }
+
+        .bgh-page .mvg-right{
+            flex: 0 0 360px;
+            max-width: 360px;
+            transform: translate(10px, 8px);
+        }
+
+        .bgh-page .mvg-stage-img{
+            width: 100%;
+            height: 205px;
+            object-fit: cover;
+            object-position: center;
+            border: 2px solid #d5be55;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            margin-bottom: 0;
+            display: block;
+        }
+
+        .bgh-page .mvg-row:last-child .mvg-stage-img{
+            height: 205px;
+            object-fit: cover;
+            background: #ffffff;
+        }
+
+        /* ========================================= */
+        /* 7. GIÁ TRỊ CỐT LÕI                        */
+        /* ========================================= */
+        .bgh-page .values-container{
+            max-width: 1220px;
+            width: 100%;
+            margin: 35px auto 30px auto;
+            padding: 0 20px;
+        }
+
+        .bgh-page .value-card-row{
+            position: relative;
+            border: 1.5px solid #E41F28;
+            border-radius: 4px;
+            background: #ffffff;
+            margin-bottom: 24px;
+            padding: 12px 28px 12px 260px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+        }
+
+        .bgh-page .values-container .value-card-row:last-child{
+            min-height: 110px;
+        }
+
+        .bgh-page .value-badge-pill{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            position: absolute;
+            left: -28px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #E41F28;
+            color: #FFF8BB;
+            width: 250px;
+            height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 68px 0 24px;
+            border-radius: 0;
+            font-weight: 800;
+            font-size: 24px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 14px rgba(228, 31, 40, 0.35);
+            white-space: nowrap;
+            letter-spacing: 0.5px;
+            clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
+            background: linear-gradient(180deg, #E41F28 0%, #c8172a 100%);
+        }
+
+        .bgh-page .value-badge-pill span{
+            color: var(--color-gold);
+            font-weight: 800;
+        }
+
+        .bgh-page .value-list{
+            list-style: disc;
+            padding-left: 20px;
+            margin: 0;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #333333;
+            text-align: justify;
+            text-align-last: left;
+        }
+
+        .bgh-page .value-list li{
+            margin-bottom: 2px;
+        }
+        .bgh-page .value-list li:last-child{
+            margin-bottom: 0;
+        }
+        .bgh-page .value-list li::marker{
+            color: #333333;
+        }
+
+        /* ĐOẠN VĂN TỔNG KẾT BÊN DƯỚI */
+        .bgh-page .core-summary-box{
+            max-width: 1220px;
+            width: 100%;
+            margin: 24px auto 35px auto;
+            padding: 0 20px;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.65;
+            color: #333333;
+            text-align: justify;
+            text-align-last: left;
+        }
+
+        .bgh-page .core-summary-box strong{
+            color: #333333;
+            font-weight: 700;
+        }
+
+        /* ========================================= */
+        /* 8. MAIN FOOTER (THEO ẢNH MỚI BẠN GỬI)     */
+        /* ========================================= */
+        .bgh-page .vl-footer{
+            background-color: #E41F28;
+            color: #ffffff;
+            padding: 35px 20px 40px 20px;
+            width: 100%;
+            margin-bottom: 0;
+        }
+
+        .bgh-page .vl-footer-inner{
+            max-width: 1220px;
+            width: 100%;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        .bgh-page .footer-col-1{
+            flex: 1.1;
+        }
+
+        .bgh-page .footer-col-2{
+            flex: 1.25;
+        }
+
+        .bgh-page .footer-col-3{
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .bgh-page .footer-heading{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 6px;
+            letter-spacing: 0.3px;
+        }
+
+        .bgh-page .footer-divider-line{
+            width: 100%;
+            height: 1px;
+            background-color: rgba(255,255,255,0.45);
+            margin-bottom: 16px;
+        }
+
+        .bgh-page .vlu-main-logo{
+            margin-bottom: 14px;
+        }
+
+        .bgh-page .img-vlu{
+            height: 44px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .bgh-page .footer-sub-logos{
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .bgh-page .sub-logo{
+            height: 28px;
+            width: auto;
+            object-fit: contain;
+        }
+        .bgh-page .sub-logo.round{
+            height: 32px;
+        }
+
+        .bgh-page .footer-contact-line{
+            font-size: 13.5px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .bgh-page .footer-link{
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .bgh-page .footer-link:hover{
+            text-decoration: underline;
+        }
+
+        .bgh-page .footer-hotline-wrap{
+            margin-top: 14px;
+        }
+
+        .bgh-page .btn-hotline-pill{
+            display: inline-block;
+            background-color: #0e1f68;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            padding: 8px 24px;
+            border-radius: 25px;
+            text-decoration: none;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+            transition: background 0.2s, transform 0.2s;
+        }
+        .bgh-page .btn-hotline-pill:hover{
+            background-color: #08154a;
+            transform: translateY(-1px);
+        }
+
+        .bgh-page .footer-map-wrapper{
+            display: block;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            transition: transform 0.2s;
+        }
+        .bgh-page .footer-map-wrapper:hover{
+            transform: scale(1.02);
+        }
+
+        .bgh-page .footer-map-image{
+            width: 100%;
+            max-width: 260px;
+            height: auto;
+            display: block;
+        }
+
+        /* ========================================= */
+        /* 9. STICKY BOTTOM BANNER                   */
+        /* ========================================= */
+        .bgh-page .sticky-bottom-banner{
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            z-index: 99999;
+            pointer-events: none;
+            display: flex;
+            justify-content: center;
+            padding-bottom: 6px;
+        }
+
+        .bgh-page .sticky-banner-wrap{
+            pointer-events: auto;
+            position: relative;
+            max-width: 820px;
+            width: 95%;
+            background: #ffffff;
+            border-radius: 6px;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.18);
+            border: 1px solid #ffd2d5;
+            overflow: hidden;
+        }
+
+        .bgh-page .sticky-close-btn{
+            position: absolute;
+            top: 5px;
+            right: 8px;
+            background: rgba(0,0,0,0.5);
+            color: #ffffff;
+            border: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            font-size: 11px;
+            line-height: 18px;
+            text-align: center;
+            cursor: pointer;
+            z-index: 10;
+            transition: background 0.2s;
+        }
+        .bgh-page .sticky-close-btn:hover{
+            background: #E41F28;
+        }
+
+        .bgh-page .sticky-banner-body{
+            display: flex;
+            align-items: center;
+            height: 70px;
+        }
+
+        .bgh-page .sticky-banner-thumb{
+            height: 100%;
+            width: 180px;
+            flex-shrink: 0;
+        }
+        .bgh-page .sticky-banner-thumb img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .bgh-page .sticky-banner-text{
+            flex: 1;
+            text-align: center;
+            padding: 0 15px;
+        }
+
+        .bgh-page .sticky-sub{
+            font-size: 14px;
+            font-weight: 700;
+            color: #E41F28;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .bgh-page .sticky-main{
+            font-family: 'Atlante Display', 'Montserrat', sans-serif;
+            font-size: 18px;
+            font-weight: 900;
+            color: #E41F28;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .bgh-page .sticky-banner-action{
+            padding-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .bgh-page .sticky-action-btn{
+            display: inline-block;
+            background-color: #E41F28;
+            color: #ffffff;
+            font-size: 13.5px;
+            font-weight: 800;
+            padding: 9px 24px;
+            border-radius: 4px;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: background 0.2s;
+        }
+        .bgh-page .sticky-action-btn:hover{
+            background-color: #b51525;
+        }
+
+        /* ========================================= */
+        /* NAVIGATION                               */
+        /* ========================================= */
+        .bgh-page .vl-mobile-toggle{ display: none; }
+
+
+        .bgh-page{
+            --red: #E41F28;
+            --dark-red: #9b111e;
+            --text: #333333;
+            --navy: #0e1f68;
+        }
+
+
+        .bgh-page .topbar{
+            min-height: 57px;
+            display: flex;
+            align-items: center;
+            background: var(--red);
+            color: #ffffff;
+        }
+
+        .bgh-page .topbar-inner, .bgh-page .nav-inner{
+            width: 100%;
+            padding: 0 60px;
+            margin: 0 auto;
+        }
+
+        .bgh-page .topbar-inner{
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .bgh-page .apply-link{
+            padding: 9px 22px;
+            border-radius: 6px;
+            background: #f5a12b;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 800;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .bgh-page .topbar-link{
+            color: #ffffff;
+            font-weight: 500;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .bgh-page .topbar-separator{
+            color: rgba(255, 255, 255, 0.65);
+        }
+
+        .bgh-page .language-links{
+            display: flex;
+            gap: 8px;
+        }
+
+        .bgh-page .language-link{
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 13px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            background: var(--dark-red);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .bgh-page .language-link img{
+            width: 16px;
+            height: auto;
+        }
+
+        .bgh-page .main-nav{
+            position: relative;
+            z-index: 100001;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .bgh-page .nav-inner{
+            min-height: 88px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 32px;
+        }
+
+        .bgh-page .brand img{
+            display: block;
+            width: 130px;
+            height: 58px;
+            object-fit: contain;
+        }
+
+        .bgh-page .nav-links{
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 32px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .bgh-page .nav-links a{
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--text);
+            font-size: 17px;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .bgh-page .nav-links a:hover, .bgh-page .nav-links a:focus-visible{
+            color: var(--red);
+        }
+
+        .bgh-page .nav-links svg{
+            width: 11px;
+            height: 11px;
+        }
+
+        .bgh-page .menu-toggle{
+            display: none;
+            width: 34px;
+            height: 28px;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 3px 0;
+            border: 0;
+            background: none;
+            cursor: pointer;
+        }
+
+        .bgh-page .menu-toggle span{
+            width: 100%;
+            height: 3px;
+            border-radius: 3px;
+            background: var(--red);
+        }
+
+        .bgh-page .footer{
+            width: 100%;
+            padding: 48px 60px 54px;
+            background: var(--red);
+            color: #ffffff;
+        }
+
+        .bgh-page .footer-inner{
+            width: 100%;
+            max-width: 1440px;
+            display: grid;
+            grid-template-columns: 1.1fr 1.25fr 1fr;
+            gap: 44px;
+            margin: 0 auto;
+        }
+
+        .bgh-page .footer-heading{
+            margin: 0 0 12px;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 800;
+        }
+
+        .bgh-page .footer-divider{
+            height: 1px;
+            margin-bottom: 22px;
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        .bgh-page .main-logo{
+            display: block;
+            width: auto;
+            height: 66px;
+            max-width: 100%;
+            margin: 0 auto 20px;
+            object-fit: contain;
+            object-position: left center;
+        }
+
+        .bgh-page .partner-logos{
+            display: flex;
+            min-height: 42px;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .bgh-page .partner-logo{
+            display: block;
+            width: auto;
+            height: 30px;
+            max-width: 40%;
+            object-fit: contain;
+        }
+
+        .bgh-page .partner-logo.uts{
+            height: 42px;
+        }
+
+        .bgh-page .contact-line{
+            margin: 0 0 14px;
+            color: #ffffff;
+            font-size: 16px;
+            line-height: 1.55;
+            overflow-wrap: anywhere;
+        }
+
+        .bgh-page .contact-line a{
+            color: #ffffff;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .bgh-page .hotline{
+            display: inline-block;
+            margin-top: 6px;
+            padding: 13px 30px;
+            border-radius: 28px;
+            background: var(--navy);
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: 900;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .bgh-page .map-frame{
+            display: block;
+            width: 100%;
+            height: 208px;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        .bgh-page .back-to-top{
+            position: fixed;
+            right: 24px;
+            bottom: 90px;
+            z-index: 100000;
+            display: grid;
+            width: 50px;
+            height: 50px;
+            place-items: center;
+            border: 0;
+            border-radius: 50%;
+            background: var(--navy);
+            color: #ffffff;
+            cursor: pointer;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .bgh-page .back-to-top svg{
+            width: 22px;
+            height: 22px;
+        }
+
+        .bgh-page .back-to-top:focus-visible, .bgh-page .menu-toggle:focus-visible, .bgh-page a:focus-visible{
+            outline: 3px solid #ffffff;
+            outline-offset: 3px;
+        }
+
+
+
+
+
+
+
+
+
+    
+.bgh-page {
+    box-sizing: border-box;
+    position: relative;
+    width: 1280px !important;
+    min-width: 1280px !important;
+    max-width: 1280px !important;
+    margin: 0 auto !important;
+    padding: 0;
+    overflow-x: clip;
+    font-family: 'Montserrat', sans-serif;
+}
+.bgh-page, .bgh-page * { box-sizing: border-box; }
+.bgh-page img { max-width: 100%; }
+.bgh-page .back-to-top { text-decoration: none; }
+.bgh-page .sticky-dismiss-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+.bgh-page .sticky-dismiss-toggle:checked ~ .sticky-bottom-banner { display: none; }
+.bgh-page .sticky-dismiss-toggle:focus-visible ~ .sticky-bottom-banner .sticky-close-btn {
+    outline: 2px solid #E41F28;
+    outline-offset: 2px;
+}
+
+/* Mobile và tablet: giữ nguyên khung desktop 1280px, thu nhỏ bằng JS. */
+@media (max-width: 1279px) {
+    .bgh-page .sticky-banner-wrap { max-width: 820px; }
+}
+
+/* MOBILE: Bố cục Ban Giám hiệu theo mẫu, giữ nguyên khung zoom 1280px. */
+@media (max-width: 768px) {
+    .bgh-page .leadership-wrapper {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto;
+        padding: 112px 0 56px;
+        gap: 132px;
+        background: #ffffff;
+    }
+
+    .bgh-page .leader-card-row.card-hung,
+    .bgh-page .leader-card-row.card-nhan {
+        display: block;
+        width: 960px;
+        max-width: 82%;
+        margin: 0 auto;
+        position: relative;
+        isolation: isolate;
+        overflow: visible;
+    }
+
+    .bgh-page .leader-card-row .leader-info-box {
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        border: 0;
+        border-radius: 16px;
+        background: #E41F28;
+        transform: none;
+        position: relative;
+        display: block;
+    }
+
+    .bgh-page .card-hung .leader-info-box {
+        padding: 28px 58px 38px 174px;
+        text-align: left;
+    }
+
+    .bgh-page .card-nhan .leader-info-box {
+        padding: 28px 174px 38px 58px;
+        text-align: right;
+    }
+
+    .bgh-page .leader-card-row .leader-badge-container {
+        position: absolute;
+        top: -66px;
+        width: 245px;
+        height: auto;
+        z-index: 2;
+    }
+
+    .bgh-page .card-hung .leader-badge-container {
+        left: -82px;
+        right: auto;
+    }
+
+    .bgh-page .card-nhan .leader-badge-container {
+        right: -82px;
+        left: auto;
+    }
+
+    .bgh-page .card-hung .leader-composite-portrait,
+    .bgh-page .card-nhan .leader-composite-portrait {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        top: auto;
+        bottom: auto;
+        left: auto;
+        right: auto;
+        transform: none;
+        object-fit: contain;
+    }
+
+    .bgh-page .leader-info-name {
+        font-size: 34px;
+        line-height: 1.16;
+        font-weight: 800;
+        letter-spacing: 0;
+        margin: 0;
+    }
+
+    .bgh-page .leader-info-role {
+        font-size: 28px;
+        line-height: 1.2;
+        font-weight: 700;
+        opacity: 1;
+        margin: 2px 0 27px;
+    }
+
+    .bgh-page .leader-info-quote {
+        font-size: 26px;
+        line-height: 1.28;
+        font-weight: 400;
+        font-style: italic;
+        text-align: justify;
+        text-align-last: left;
+        overflow-wrap: break-word;
+        margin: 0;
+    }
+}
+</style>
+<section class="hero-banner-section">
+        <div class="hero-banner-container">
+            <!-- Màn hình LED thông điệp chiến lược -->
+            <div class="hero-slogan-wrap">
+                <div class="hero-slogan-l1"></div>
+                <div class="hero-slogan-l2"></div>
+                <div class="hero-slogan-l3"></div>
+            </div>
+
+            <!-- Dải băng đỏ góc dưới -->
+            <div class="hero-ribbon-bar">
+                <div class="hero-ribbon-inner">
+                    <h1 class="hero-ribbon-title">BAN GIÁM HIỆU</h1>
+                    <div class="hero-ribbon-sub">TRƯỜNG CAO ĐẲNG VĂN LANG SÀI GÒN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 4. THÔNG TIN BAN GIÁM HIỆU - THUẦN CODE   -->
+    <!-- ========================================= -->
+    <section class="leadership-wrapper">
+        <!-- Card 1: ThS. Trương Văn Hưng (Lệch trái) -->
+        <div class="leader-card-row card-hung">
+            <div class="leader-badge-container">
+                <img src="./images/BAN GIÁM HIỆU-04.png" alt="ThS. Trương Văn Hưng" class="leader-composite-portrait">
+            </div>
+            <div class="leader-info-box">
+                <h3 class="leader-info-name">ThS. TRƯƠNG VĂN HÙNG</h3>
+                <div class="leader-info-role">Hiệu trưởng</div>
+                <p class="leader-info-quote">“Tại VLSC, chúng tôi tin rằng mọi thành công đều bắt đầu từ sự ‘Nỗ lực - Nỗ lực - Và nỗ lực’. Chúng&nbsp;tôi cam kết kiến tạo một không gian học tập ứng dụng thực tiễn để bạn rèn luyện bản lĩnh, nuôi dưỡng niềm tin và luôn hướng về phía trước như những đóa hướng dương đón ánh mặt trời. Hãy bắt đầu hành trình tương lai tại VLSC với một tinh thần chủ động và sẵn sàng chinh phục!”</p>
+            </div>
+        </div>
+
+        <!-- Card 2: TS. Trần Thanh Nhàn (Lệch phải, nội dung căn phải) -->
+        <div class="leader-card-row card-nhan">
+            <div class="leader-info-box">
+                <h3 class="leader-info-name">TS. TRẦN THANH NHÀN</h3>
+                <div class="leader-info-role">Phó hiệu trưởng</div>
+                <p class="leader-info-quote">“Sức sống và uy tín của VLSC được minh chứng bằng niềm tin trọn vẹn từ các bậc phụ huynh và sự&nbsp;phát&nbsp;triển toàn diện của người học. Chúng tôi không ngừng nâng cao chất lượng đào tạo để tiếp tục là điểm tựa vững chắc cho hành trình chinh phục tương lai của bạn.”</p>
+            </div>
+            <div class="leader-badge-container">
+                <img src="./images/BAN GIÁM HIỆU-03.png" alt="TS. Trần Thanh Nhàn" class="leader-composite-portrait">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 5. SECTION TRIẾT LÝ GIÁO DỤC - THUẦN CODE -->
+    <!-- ========================================= -->
+    <section class="trietly-header-banner">
+        <div class="trietly-banner-inner">
+            <h2 class="trietly-banner-title">TRIẾT LÝ GIÁO DỤC</h2>
+        </div>
+    </section>
+
+    <section class="trietly-body-content">
+        <!-- Ảnh nhóm lãnh đạo tại phòng làm việc -->
+        <img src="./images/office_group.jpg" alt="Tập thể Lãnh đạo Ban Giám Hiệu Cao đẳng Văn Lang Sài Gòn" class="office-group-img">
+
+        <h2 class="trietly-main-heading">CHÍNH TRỰC - TẬN TÂM - PHÁT TRIỂN</h2>
+        <p class="trietly-main-desc">
+            <em>Triết lý giáo dục của Cao đẳng Văn Lang Sài Gòn giúp định hướng mọi hoạt động quản lý, đào tạo và học tập của tập thể sư&nbsp;phạm Nhà trường</em>
+        </p>
+
+        <!-- 3 CỘT TRỤ CỘT BO TRÒN ĐỎ THUẦN CODE -->
+        <div class="pillars-grid">
+            <div class="pillar-card">
+                <h3>CHÍNH TRỰC</h3>
+                <ul>
+                    <li>Trung thực, ngay&nbsp;thẳng và nhất quán trong suy nghĩ, lời nói, việc làm.</li>
+                    <li>Hành xử theo chuẩn mực đạo&nbsp;đức&nbsp;xã&nbsp;hội và nghề nghiệp.</li>
+                    <li>Trung thành, công tâm, tạo dựng niềm tin và nhận được sự ủng hộ.</li>
+                    <li>Hài hòa lợi ích cá nhân chính đáng với lợi ích tập thể, cộng đồng.</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <h3>TẬN TÂM</h3>
+                <ul>
+                    <li>Làm việc với ý chí, nỗ lực và tinh thần trách nhiệm.</li>
+                    <li>Thể hiện qua lòng yêu nghề, say mê công việc, tinh thần cầu tiến và không ngừng cải tiến.</li>
+                    <li>Có trách nhiệm, kiên trì, không ngại khó và vững vàng trước áp lực.</li>
+                    <li>Góp phần nâng cao uy tín và khẳng định giá trị mỗi người.</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <h3>PHÁT TRIỂN</h3>
+                <ul>
+                    <li>Tạo thêm giá trị hữu hình và vô hình trong công việc, cuộc sống.</li>
+                    <li>Là quá trình cần nỗ lực, ý chí và định hướng rõ ràng của mỗi cá nhân, tập thể.</li>
+                    <li>Gắn với sự bền vững và hạnh phúc.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 6. SECTION SỨ MỆNH - TẦM NHÌN - MỤC TIÊU  -->
+    <!-- ========================================= -->
+    <section class="section-bar-red bar-mvg">
+        <h2>SỨ MỆNH - TẦM NHÌN - MỤC TIÊU</h2>
+    </section>
+
+    <section class="mvg-container">
+        <div class="mvg-row">
+            <div class="mvg-left">
+                <h3 class="mvg-heading">SỨ MỆNH</h3>
+                <p class="mvg-text">
+                    Cao đẳng Văn Lang Sài Gòn đào tạo đội ngũ lao động giỏi nghề, tận tâm, có tinh thần cầu tiến, cải tiến và có đủ năng lực cạnh tranh trong thị trường lao động nội địa và quốc tế.
+                </p>
+            </div>
+            <div class="mvg-right">
+                <img src="./images/VLSC-491.JPG" alt="Lễ kỷ niệm 5 năm thành lập Trường Cao đẳng Văn Lang Sài Gòn" class="mvg-stage-img">
+            </div>
+        </div>
+
+        <div class="mvg-row">
+            <div class="mvg-left">
+                <h3 class="mvg-heading">TẦM NHÌN</h3>
+                <p class="mvg-text">
+                    Đến năm 2030, VLSC sẽ trở thành một trong những Trường Cao đẳng chất lượng cao, dẫn dắt xu hướng nghề nghiệp, cung ứng nguồn nhân lực đủ năng lực cạnh tranh và bản lĩnh hội nhập thị trường lao động toàn cầu, có sức hút với cả sinh viên trong nước và quốc tế.
+                </p>
+            </div>
+            <div class="mvg-right">
+                <img src="./images/VLSC-361.JPG" alt="Hoạt động sân khấu của Trường Cao đẳng Văn Lang Sài Gòn" class="mvg-stage-img">
+            </div>
+        </div>
+
+        <div class="mvg-row">
+            <div class="mvg-left">
+                <h3 class="mvg-heading">MỤC TIÊU</h3>
+                <ol class="mvg-list">
+                    <li><strong>1.</strong> Chuẩn hóa mô hình đào tạo nghề theo chuẩn quốc tế;</li>
+                    <li><strong>2.</strong> Tiếp tục phát triển hệ sinh thái hợp tác doanh nghiệp;</li>
+                    <li><strong>3.</strong> Tăng quy mô sinh viên;</li>
+                    <li><strong>4.</strong> Đa ngành - Đa phương thức đào tạo;</li>
+                    <li><strong>5.</strong> 100% chương trình gắn với việc làm;</li>
+                    <li><strong>6.</strong> Trở thành Trung tâm đào tạo quốc tế chuẩn mực.</li>
+                </ol>
+            </div>
+            <div class="mvg-right">
+                <img src="./images/T3.29%20-%20S%E1%BB%B1%20ki%E1%BB%87n%20c%C3%B4ng%20b%E1%BB%91%20ki%E1%BB%83m%20%C4%91%E1%BB%8Bnh-395.jpg" alt="Tập thể lao động xuất sắc năm học 2023 - 2024" class="mvg-stage-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================= -->
+    <!-- 7. SECTION GIÁ TRỊ CỐT LÕI - THUẦN CODE   -->
+    <!-- ========================================= -->
+    <section class="section-bar-red">
+        <h2>GIÁ TRỊ CỐT LÕI</h2>
+    </section>
+
+    <section class="values-container">
+        <!-- 1. ĐA DẠNG -->
+        <div class="value-card-row">
+            <div class="value-badge-pill"><span>ĐA DẠNG</span></div>
+            <ul class="value-list">
+                <li>Đa dạng về ngành, nghề đào tạo.</li>
+                <li>Đa dạng về đối tượng đào tạo.</li>
+                <li>Đa dạng về phương thức tuyển sinh.</li>
+                <li>Đa dạng về phương pháp đào tạo.</li>
+                <li>Đa dạng về cơ hội trải nghiệm và nghề nghiệp.</li>
+                <li>Người học có thể đáp ứng nhiều môi trường lao động thực tiễn đa dạng.</li>
+            </ul>
+        </div>
+
+        <!-- 2. LINH HOẠT -->
+        <div class="value-card-row">
+            <div class="value-badge-pill"><span>LINH HOẠT</span></div>
+            <ul class="value-list">
+                <li>Linh hoạt trong tư duy để luôn có suy nghĩ tích cực, lạc quan, cởi mở chủ động tìm kiếm giải pháp, ý tưởng mới cho mọi vấn đề.</li>
+                <li>Linh hoạt trong hành động để thao tác, tổ chức thực hiện mọi việc hiệu quả, tối ưu hóa việc sử dụng các nguồn lực (nhân lực, tài lực, vật lực).</li>
+                <li>Linh hoạt trong ứng xử để hòa hợp các mối quan hệ, tự trọng và tôn trọng người khác.</li>
+                <li>Linh hoạt để cân bằng và thích ứng trước mọi “biến số” khó lường trong công việc và cuộc sống.</li>
+                <li>Linh hoạt để tự chủ và hạnh phúc.</li>
+                <li>Linh hoạt có thể tạo ra những giá trị khác biệt từ sự giải phóng cảm xúc, tư duy, hành động của mỗi cá&nbsp;nhân.</li>
+            </ul>
+        </div>
+
+        <!-- 3. THỰC TẾ -->
+        <div class="value-card-row">
+            <div class="value-badge-pill"><span>THỰC TẾ</span></div>
+            <ul class="value-list">
+                <li>Thực tế vừa là điều kiện, cơ sở vừa là mục tiêu của sự đa dạng và linh hoạt.</li>
+                <li>Thực tế biểu hiện trong thực dạy, thực học, thực làm.</li>
+                <li>Thành quả lao động phải mang lại lợi ích thực tế cho người lao động, gia đình và cộng đồng.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ĐOẠN VĂN GIỚI THIỆU PHÍA DƯỚI -->
+    <div class="core-summary-box">
+        Đề ra những giá trị cốt lõi trên, <strong>Cao đẳng Văn Lang Sài Gòn</strong> trước nhất bám sát định hướng sáng lập Trường là tạo nên một hệ sinh thái đào tạo mới, năng động, phù hợp và đáp ứng nhu cầu của nhiều đối tượng từ người học lần đầu đến người có nhu cầu tái đào tạo, từ trình độ cơ bản đến nâng cao, từ người lao động đến nhà tuyển dụng và xã hội. VLSC kiên trì xây dựng môi trường đào tạo thân thiện, bám sát nhu cầu thực tiễn, góp phần huấn luyện và cung ứng đội ngũ lao động không chỉ vững kiến thức, chắc kĩ năng mà còn có thái độ lao động nghiêm túc, có khả năng thích ứng cao với nhiều môi trường, yêu cầu công việc, có ý chí và tinh thần cầu tiến, có mong muốn tự phát triển bản thân để tiến bộ mỗi ngày.
+    </div>
+
+<a class="back-to-top" href="#bgh-page" aria-label="Lên đầu trang">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 14 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </a>
+
+<input class="sticky-dismiss-toggle" id="bgh-dismiss-sticky" type="checkbox" aria-label="Ẩn banner đăng ký xét tuyển">
+<div class="sticky-bottom-banner" id="stickyBottomBanner">
+        <div class="sticky-banner-wrap">
+            <label class="sticky-close-btn" for="bgh-dismiss-sticky" title="Đóng banner">✕</label>
+            <div class="sticky-banner-body">
+                <div class="sticky-banner-thumb">
+                    <img src="./images/bottom_thumb.jpg" alt="Văn Lang Sài Gòn">
+                </div>
+                <div class="sticky-banner-text">
+                    <div class="sticky-sub">ĐĂNG KÝ XÉT TUYỂN</div>
+                    <div class="sticky-main">NHẬN NGAY HỌC BỔNG HẤP DẪN</div>
+                </div>
+                <div class="sticky-banner-action">
+                    <a href="https://xettuyen.vanlangsaigon.edu.vn/" target="_blank" class="sticky-action-btn">ĐĂNG KÝ</a>
+                </div>
+            </div>
+        </div>
+</div>
+        <script>
+        (() => {
+            const page = document.getElementById('bgh-page');
+            const baseWidth = 1280;
+
+            const fitDesktopLayout = () => {
+            const parentWidth = page.parentElement ? page.parentElement.clientWidth : 0;
+            const availableWidth = Math.min(parentWidth || window.innerWidth, document.documentElement.clientWidth || window.innerWidth);
+            const scale = Math.min(1, availableWidth / baseWidth);
+            page.style.zoom = scale < 1 ? String(scale) : '';
+            };
+
+            fitDesktopLayout();
+            window.addEventListener('resize', fitDesktopLayout);
+            if (typeof ResizeObserver !== 'undefined' && page.parentElement) {
+                const observer = new ResizeObserver(fitDesktopLayout);
+                observer.observe(page.parentElement);
+            }
+        })();
+        </script>
+</div>
